@@ -1,0 +1,78 @@
+{
+  "name": "lupa",
+  "productName": "Lupa",
+  "version": "1.0.0",
+  "description": "Inventário local do seu PC: programas, jogos e arquivos organizados por tamanho e tipo.",
+  "main": "src/main.js",
+  "private": true,
+  "license": "MIT",
+  "author": "Klaus Deor",
+  "homepage": "https://github.com/klaus-deor/lupa#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/klaus-deor/lupa.git"
+  },
+  "bugs": {
+    "url": "https://github.com/klaus-deor/lupa/issues"
+  },
+  "keywords": [
+    "windows",
+    "electron",
+    "storage",
+    "disk-usage",
+    "duplicates",
+    "uninstaller",
+    "cleanup"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "smoke": "electron . --smoke-test",
+    "capture": "node scripts/capture.js",
+    "icon": "node scripts/make-icon.js",
+    "demo:build": "node scripts/demo/build.js",
+    "demo:screens": "node scripts/demo/screens.js docs/images",
+    "pack": "electron-builder --win --dir --x64",
+    "build": "electron-builder --win portable --x64"
+  },
+  "dependencies": {
+    "koffi": "3.3.0"
+  },
+  "devDependencies": {
+    "electron": "44.3.0",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "appId": "com.lupa.desktop",
+    "productName": "Lupa",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json",
+      "README.md"
+    ],
+    "asarUnpack": [
+      "src/core/**/*",
+      "node_modules/koffi/**/*",
+      "node_modules/@koromix/**/*"
+    ],
+    "npmRebuild": false,
+    "publish": null,
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "assets/icon.ico",
+      "signExecutable": false
+    },
+    "portable": {
+      "artifactName": "Lupa-${version}.exe"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+[
+  { "route": "overview", "wait": 2500, "name": "overview" },
+  { "js": "(() => { const el = [...document.querySelectorAll('*')].find(e => /auto|scroll/.test(getComputedStyle(e).overflowY) && e.scrollHeight > e.clientHeight + 50); if (el) el.scrollTop = el.scrollHeight; })()", "wait": 1200, "name": "cleanup" },
+  { "route": "apps", "js": "(() => { const el = [...document.querySelectorAll('*')].find(e => /auto|scroll/.test(getComputedStyle(e).overflowY) && e.scrollHeight > e.clientHeight + 50); if (el) el.scrollTop = 0; })()", "wait": 1500, "name": "apps" },
+  { "route": "games", "wait": 1800, "name": "games" },
+  { "route": "files", "params": { "category": "personal", "minSize": 1073741824 }, "wait": 1500, "name": "files" },
+  { "route": "folders", "wait": 1200 },
+  { "js": "[...document.querySelectorAll('.tree-row.is-dir')].find(r => r.textContent.includes('D:')).click()", "wait": 1000 },
+  { "js": "[...document.querySelectorAll('.tree-row.is-dir')].find(r => r.textContent.includes('Users')).click()", "wait": 1000 },
+  { "js": "[...document.querySelectorAll('.tree-row.is-dir')].find(r => r.textContent.includes('Ana')).click()", "wait": 1200, "name": "folders" },
+  { "route": "types", "wait": 1500 },
+  { "js": "[...document.querySelectorAll('.cat-bar-row')].find(r => r.textContent.includes('Modelos de IA')).click()", "wait": 1500, "name": "types" },
+  { "route": "duplicates", "js": "document.querySelector('.dup-options .btn-primary').click()", "until": "!!document.querySelector('.dup-summary') || !!document.querySelector('.view-duplicates .empty')", "timeout": 600000, "wait": 1000 },
+  { "js": "[...document.querySelectorAll('.dup-summary .btn')].find(b => b.textContent.includes('cópias extras')).click()", "wait": 600, "name": "duplicates" },
+  { "js": "document.querySelector('#selection-bar .btn-danger').click()", "wait": 1200, "name": "trash" },
+  { "js": "document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' })); window.__lupa.selection.clear()", "wait": 400 },
+  { "route": "games", "js": "document.querySelector('.game-card .btn-ghost-danger').click()", "wait": 900, "name": "uninstall" },
+  { "js": "document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }))", "wait": 300 },
+  { "route": "overview", "js": "document.querySelector('.scan-widget .row .btn:last-child').click()", "wait": 1500, "name": "scan" },
+  { "js": "document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }))", "wait": 300 }
+]

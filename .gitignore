@@ -1,0 +1,8 @@
+node_modules/
+dist/
+artifacts/
+*.log
+
+# registro privado da conversa de desenvolvimento (contém caminhos e nomes do PC do autor)
+docs/conversa-desenvolvimento.md
+scripts/export-conversa.js
