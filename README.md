@@ -1,3 +1,5 @@
+<p align="right"><b>Português</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <img src="assets/icon.png" width="104" alt="Ícone do Lupa">
 </p>
@@ -15,6 +17,11 @@
   <img alt="Node.js 22.12 ou superior" src="https://img.shields.io/badge/Node.js-%E2%89%A5%2022.12-5FA04E?logo=nodedotjs&logoColor=white">
   <img alt="100% local" src="https://img.shields.io/badge/dados-100%25%20locais-22c55e">
   <img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-blue">
+  <a href="https://github.com/klaus-deor/lupa/releases/latest"><img alt="Última versão" src="https://img.shields.io/github/v/release/klaus-deor/lupa?label=vers%C3%A3o&color=7c6bff"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/klaus-deor/lupa/releases/latest"><b>⬇️ Baixar para Windows</b></a> · portátil, sem instalação · <a href="README.en.md">Read in English</a>
 </p>
 
 <p align="center">
@@ -189,7 +196,7 @@ O Lupa ajuda a decidir, e quem decide é você. Todas as ações destrutivas pas
 
 ## Como usar
 
-1. Gere o executável (veja [Desenvolvimento](#desenvolvimento)) ou rode direto com `npm start`.
+1. Baixe o `Lupa-<versão>.exe` na página de [Releases](https://github.com/klaus-deor/lupa/releases/latest). Ele é portátil: não precisa instalar, é só abrir. Se preferir, rode a partir do código-fonte (veja [Desenvolvimento](#desenvolvimento)).
 2. Abra o **Lupa**. As abas **Programas** e **Jogos** carregam na hora.
 3. Para ver os arquivos, clique em **Escanear agora** (todos os discos fixos) ou escolha discos e pastas específicos.
 4. Explore pela **Visão geral** ou pelas abas da barra lateral. Selecione itens e use **Mover para a Lixeira** ou a tecla <kbd>Delete</kbd>.
